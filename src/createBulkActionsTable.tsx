@@ -24,7 +24,7 @@ import classNames from 'classnames';
 import get from 'lodash.get';
 import pluralize, { singular } from 'pluralize';
 import { useMemo, useRef } from 'react';
-import { Preview } from 'sanity';
+import { Preview } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy';
 import { ListItem, usePaneRouter } from 'sanity/structure';
 
 import BulkActionsMenu from './BulkActionsMenu';

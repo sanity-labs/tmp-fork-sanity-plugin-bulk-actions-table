@@ -1,6 +1,6 @@
 import { SpinnerIcon } from '@sanity/icons';
 import { Badge } from '@sanity/ui';
-import styled, { css, keyframes } from 'styled-components';
+import { css, keyframes, styled } from 'styled-components';
 
 import { CellPrimitive, TablePrimitive } from './table/primitives';
 

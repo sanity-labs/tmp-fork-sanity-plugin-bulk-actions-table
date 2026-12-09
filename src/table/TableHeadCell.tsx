@@ -1,7 +1,7 @@
 import { ChevronDownIcon, ChevronUpIcon } from '@sanity/icons';
 import { Box, Button, Text, Tooltip } from '@sanity/ui';
 import { useCallback } from 'react';
-import styled, { css } from 'styled-components';
+import { css, styled } from 'styled-components';
 
 import { orderColumnDefault } from '../constants';
 import { useBulkActionsTableContext } from '../context';

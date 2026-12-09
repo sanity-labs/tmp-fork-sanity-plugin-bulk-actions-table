@@ -1,9 +1,9 @@
 import { Card, CardProps } from '@sanity/ui';
 import { PropsWithChildren, forwardRef } from 'react';
-import styled, { css } from 'styled-components';
+import { css, styled } from 'styled-components';
 
 // Table
-const TableWrapper = forwardRef<HTMLDivElement, CardProps>(
+const TableWrapper = forwardRef<HTMLDivElement, PropsWithChildren<CardProps>>(
   (props = {}, ref) => <Card as="table" ref={ref} {...props} />,
 );
 

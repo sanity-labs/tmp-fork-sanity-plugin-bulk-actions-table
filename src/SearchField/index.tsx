@@ -2,7 +2,7 @@ import { SearchIcon } from '@sanity/icons';
 import { TextInput } from '@sanity/ui';
 import debounce from 'lodash.debounce';
 import { useCallback, useEffect } from 'react';
-import styled from 'styled-components';
+import { styled } from 'styled-components';
 
 import { useBulkActionsTableContext } from '../context';
 import { isValidSearchQuery, sanitizeGroqInput } from '../utils/sanitization';

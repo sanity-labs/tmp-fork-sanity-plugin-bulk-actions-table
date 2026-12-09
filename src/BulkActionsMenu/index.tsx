@@ -17,8 +17,8 @@ import {
 import { nanoid } from 'nanoid';
 import { useMemo, useState } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
-import { Preview } from 'sanity';
-import styled from 'styled-components';
+import { Preview } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy';
+import { styled } from 'styled-components';
 
 import { useBulkActionsTableContext } from '../context';
 import { handleBulkOperationError } from '../utils/errorHandling';

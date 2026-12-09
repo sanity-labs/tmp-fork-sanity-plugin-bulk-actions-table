@@ -11,7 +11,7 @@ import {
 } from '@sanity/ui';
 import { useMemo } from 'react';
 import { SchemaType } from 'sanity';
-import styled from 'styled-components';
+import { styled } from 'styled-components';
 
 import { defaultDatetimeFields } from '../constants';
 import { IndeterminateIndicator } from '../styles';
